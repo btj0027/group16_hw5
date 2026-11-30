@@ -5,7 +5,7 @@
 using namespace std;
 // Constants
 
-const int TOTAL_DUELS = 10000;
+const int TOTAL_DUELS = 10;
 const int AARON_SHOT_RANGE = 3;
 const int BOB_SHOT_RANGE = 2;
 const int CHARLIE_SHOT_RANGE = 1;
@@ -96,7 +96,7 @@ int main()
     int Bob_wins1 = 0;
     int Charlie_wins1 = 0;
 
-    cout << "Ready to test strategy 1 (run 10000 times):" << endl;
+    cout << "Ready to test strategy 1 (run 10 times):" << endl;
 
     display_output = false;
 
@@ -128,7 +128,6 @@ int main()
 
     cout << endl;
 
-    cout << "Ready to test strategy 2 (run 10000 times):" << endl;
 
     display_output = false;
 
