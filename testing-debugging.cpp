@@ -126,8 +126,8 @@ int main()
     int Bob_wins2 = 0;
     int Charlie_wins2 = 0;
 
-    cout << "Ready to test strategy 2 (run 10,000 times):" << endl;
     cout << endl;
+    cout << "Ready to test strategy 2 (run 10,000 times):" << endl;
 
 
     display_output = false;
